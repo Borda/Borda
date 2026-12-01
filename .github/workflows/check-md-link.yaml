@@ -28,6 +28,5 @@ jobs:
             './**/*.yml'
             './**/*.yaml'
             --include-verbatim
-            --exclude https://ossinsight.io/analyze/Borda
             --exclude linkedin.com
           fail: true

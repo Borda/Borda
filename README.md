@@ -1,8 +1,11 @@
 ### Hi there 👋 I'm Jirka Borovec
 
+<!--
 ![Profile views](https://komarev.com/ghpvc/?username=borda&color=green)
-[![OSS Insight](https://img.shields.io/badge/OSS%20Insight-Borda-blue?style=flat-square)](https://ossinsight.io/analyze/Borda)
 [![committers.top badge](https://user-badge.committers.top/czech_republic_private/Borda.svg)](https://user-badge.committers.top/czech_republic_private/Borda)
+-->
+
+[![Top Committer](https://api.star-history.com/badge?user=Borda&year=2026)](https://www.star-history.com/borda)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jirka--borovec-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/jirka-borovec/)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Jiri%20Borovec-4285F4?style=flat-square&logo=googlescholar)](https://scholar.google.com/citations?user=0MFN7VkAAAAJ)
@@ -31,7 +34,7 @@ ______________________________________________________________________
 
 ### 🛠️ Developer Track
 
-- Create & maintain several [**open-source Python packages**](https://ossinsight.io/analyze/Borda) used by thousands of developers.
+- Create & maintain several **open-source Python packages** used by thousands of developers.
 - Contributed **code**, **CI/CD pipelines**, issue reports & reviews across the ML ecosystem.
 - Strong focus on **testing**, **automation**, and **developer experience** — from pre-commit hooks to GitHub Actions.
 - [Kaggle contributor](https://www.kaggle.com/jirkaborovec) across notebooks, competitions, and datasets — applied ML on real-world problems with published, reproducible work.
@@ -208,26 +211,7 @@ Long-term open-source contributor and maintainer. My work spans ML frameworks, d
 **Notable contributions to other projects:**
 [ultralytics/YOLOv5](https://github.com/ultralytics/yolov5),
 [DIPY](https://github.com/dipy/dipy)
-and [more...](https://ossinsight.io/analyze/Borda)
-
-______________________________________________________________________
-
-### 📊 GitHub Stats
-
-<!-- Copy-paste in your Readme.md file -->
-
-<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=6035284" target="_blank" style="display: block" align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=6035284&image_size=auto&color_scheme=dark" width="771" height="auto">
-    <img alt="Dashboard stats of @Borda" src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=6035284&image_size=auto&color_scheme=light" width="771" height="auto">
-  </picture>
-</a>
-
-<!-- Made with [OSS Insight](https://ossinsight.io/) -->
-
-<!--
-![streak stats](https://github-readme-streak-stats.herokuapp.com/?user=Borda&hide_border=true)
--->
+and more.
 
 ______________________________________________________________________
 
