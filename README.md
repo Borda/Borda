@@ -1,4 +1,4 @@
-### Hi there 👋 I'm Jirka Borovec
+# Hi there 👋 I'm Jirka Borovec
 
 <!--
 ![Profile views](https://komarev.com/ghpvc/?username=borda&color=green)
@@ -16,7 +16,7 @@
 
 ______________________________________________________________________
 
-### 🏆 Impact Ledger
+## 🏆 Impact Ledger
 
 | Area                          | Artifacts                                                                                                                                                                                                                                                                                                                                                                                                | My role                                      | Contribution signature                                                                                                                 |
 | ----------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
@@ -62,13 +62,25 @@ ______________________________________________________________________
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-Jiri%20Borovec-00d0af?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Jiri-Borovec)
 -->
 
+<details>
+<summary><b>🏅 Kaggle Ranks & Stats</b></summary>
+
+![competition](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/competition/light)
+![dataset](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/dataset/light)
+![notebook](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/notebook/light)
+![discussion](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/discussion/light)
+
+</details>
+
+[![@Borda's GitHub Wrapped 2026](https://git-wrapped.com/api/github/wrapped-card?username=Borda&theme=0)](https://git-wrapped.com/2026/Borda)
+
 ______________________________________________________________________
 
-### 🚀 Open Source & Projects
+## 🚀 Open Source & Projects
 
 Long-term open-source contributor and maintainer. My work spans ML frameworks, developer tooling, and computer vision — always aiming to make research more reproducible and engineering more enjoyable.
 
-**Active projects I maintain:**
+### Active projects I maintain
 
 - [**👁️ supervision**](https://github.com/roboflow/supervision)
   [![stars](https://img.shields.io/github/stars/roboflow/supervision?style=flat-square)](https://star-history.com/#roboflow/supervision)
@@ -126,7 +138,9 @@ Long-term open-source contributor and maintainer. My work spans ML frameworks, d
   Fills the gap between `git log` and full analytics platforms by generating quick **contribution stats** that include **issues** and **PR activity**. Built for maintainers who want a **lightweight health check** on their projects without setting up dashboards.
 -->
 
-**Emeritus maintainer** — projects I co-created and still partially supervise:
+### Emeritus maintainer
+
+Projects I co-created and still partially supervise:
 
 - [**⚡ PyTorch Lightning**](https://github.com/Lightning-AI/pytorch-lightning)
   [![stars](https://img.shields.io/github/stars/Lightning-AI/pytorch-lightning?style=flat-square)](https://star-history.com/#Lightning-AI/pytorch-lightning)
@@ -215,16 +229,7 @@ and more.
 
 ______________________________________________________________________
 
-### 🏅 Kaggle Stats
-
-![competition](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/competition/light)
-![dataset](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/dataset/light)
-![notebook](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/notebook/light)
-![discussion](https://road-to-kaggle-grandmaster.vercel.app/api/badges/jirkaborovec/discussion/light)
-
-______________________________________________________________________
-
-### 💖 Support & Consulting
+## 💖 Support & Consulting
 
 If my open-source work is useful, consider [sponsoring me](https://github.com/sponsors/Borda) 💚 — who sponsors and what it funded is recorded in [SPONSORS.md](SPONSORS.md).
 
